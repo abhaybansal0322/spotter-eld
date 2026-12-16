@@ -5,8 +5,8 @@ from functools import lru_cache
 from . import geocode_cache, http
 from .errors import NotFoundError, UpstreamError
 
-SEARCH_URL = f"{http.ORS_BASE_URL}/geocode/search"
-REVERSE_URL = f"{http.ORS_BASE_URL}/geocode/reverse"
+SEARCH_URL = f"{http.ORS_BASE_URL}/pelias/v1/search"
+REVERSE_URL = f"{http.ORS_BASE_URL}/pelias/v1/reverse"
 REVERSE_CACHE_DECIMALS = 3  # about 110 metres of latitude
 REVERSE_RADIUS_KM = 15
 REVERSE_FALLBACK_RADIUS_KM = 150  # rural interstates often have no locality within the first radius

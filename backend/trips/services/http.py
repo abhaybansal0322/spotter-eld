@@ -10,7 +10,7 @@ from urllib3.util.retry import Retry
 
 from .errors import NotFoundError, RouteTooLongError, UpstreamError  # noqa: F401  re-exported for callers of the seam
 
-ORS_BASE_URL = "https://api.openrouteservice.org"
+ORS_BASE_URL = "https://api.heigit.org"  # api.openrouteservice.org shut down Nov 2026
 
 CONNECT_TIMEOUT_S = 5
 READ_TIMEOUT_S = 8
