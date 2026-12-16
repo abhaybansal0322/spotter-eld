@@ -4,7 +4,7 @@ from dataclasses import dataclass
 from . import http
 from .errors import NotFoundError, RouteTooLongError, UpstreamError
 
-DIRECTIONS_URL = f"{http.ORS_BASE_URL}/v2/directions/driving-hgv/geojson"
+DIRECTIONS_URL = f"{http.ORS_BASE_URL}/openrouteservice/v2/directions/driving-hgv/geojson"
 PLACEHOLDER_STEP_NAMES = frozenset({"", "-"})
 ORS_NOT_FOUND_STATUS = 404
 ORS_BAD_REQUEST_STATUS = 400
